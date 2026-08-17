@@ -1,0 +1,17 @@
+{
+  "number": 521,
+  "name": "social-calendar-monitor",
+  "title": "Social Calendar Monitor",
+  "niche": "multilingual content scheduling",
+  "target_user": "content teams",
+  "primary_skill": "Vue workflow interface",
+  "secondary_skills": "Monitor, validation, documentation, privacy-aware sample data",
+  "stack": "web",
+  "kind": "web",
+  "workflow": "monitor a stream of records and surface threshold changes for multilingual content scheduling.",
+  "input_data": "event records",
+  "expected_output": "alert cards and evidence",
+  "uniqueness": "Domain social-calendar addresses multilingual content scheduling; workflow monitor uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 53,
+  "workflow_index": 1
+}
